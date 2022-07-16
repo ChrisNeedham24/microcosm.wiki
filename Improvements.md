@@ -1,6 +1,6 @@
 | Name | Description | Cost | Wealth | Harvest | Zeal | Fortune | Strength | Satisfaction |
 |------|-------------|------|--------|---------|------|---------|----------|--------------|
-| Melting Pot | A starting pot to conduct concoction. | 30 | - | - | - | +5 | - | +2 |
+| Melting Pot | A starting pot to conduct concoctions. | 30 | - | - | - | +5 | - | +2 |
 | Haunted Forest | The branches shake, yet there's no wind. | 180 | - | +1 | - | +8 | - | -5 |
 | Occult Bartering | Dealing with both dead and alive. | 180 | +1 | - | - | +8 | - | -1 |
 | Ancient Shrine | Some say it emanates an invigorating aura. | 1080 | +2 | - | -2 | +20 | - | +10 |
