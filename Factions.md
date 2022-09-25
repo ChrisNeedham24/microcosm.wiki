@@ -68,7 +68,7 @@ Blink and you'll miss it; that's the story of the settlements of the Frontier. T
 + Units have 150% of the usual power
 - Settlements have 50% of the usual strength
 
-The concept of raw power and strength has long been a core tenet of the self-dubbed Empire, with compulsory military service a feature of their culture. This value has been drilled into the populace for such an extensive period that the armed forces of the Imperials are a fearsome sight to behold. Those lining up opposite gaze at one another in an effort to gauge whether it might be preferred to retreat. But this superiority leads to carelessness, as the Imperials operate under the expectation that no one would dare attack one of their settlements for fear of retribution, and as such leave them relatively undefended.
+The concept of raw power and strength has long been a core tenet of the self-dubbed Empire, with compulsory military service a cultural feature. Drilled into the populace for such an extensive period, the armed forces of the Imperials are a fearsome sight to behold. Those opposite gaze at one another, gauging whether it might be preferred to retreat. But this superiority leads to carelessness, as the Imperials assume that no one would dare attack one of their settlements for fear of retribution, and thus leave them relatively undefended.
 
 ## The Persistent
 
