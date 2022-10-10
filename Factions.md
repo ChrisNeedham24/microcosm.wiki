@@ -86,7 +86,7 @@ Originating from an isolated part of the globe, the Explorers were first introdu
 
 ## Infidels
 
-+ Are not attacked by heathens
++ Are not attacked by heathens and share heathens' vision
 - Are attacked on sight by other empires, regardless of circumstance (likelihood of winning)
 
 Some say they were raised by Heathens, and some say that their DNA is actually closer to Heathen than human. Regardless of their biological makeup, if you approach someone on the street of any settlement and bring up the Infidels, you will be met with a look of disgust and the question 'you're not one of them, are you?'. Seen as sub-human, other empires engage in combat on sight with the Infidels, no matter the disguises they apply.
