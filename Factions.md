@@ -51,7 +51,7 @@ Glory to the ancient ones, and glory to the passionate. The Orthodox look to tho
 
 ## The Concentrated
 
-+ Settlements have 200% of the usual strength
++ Stronger settlements that grow
 - Players are limited to a single settlement
 
 For the unfamiliar, visiting the settlement of The Concentrated can be overwhelming. The sheer mass of people everywhere one looks along with the cloud-breaching towers can make one feel like they have been transported to some distant future. It is this intimidatory factor, in combination with the colossal ramparts surrounding the megapolis that have kept The Concentrated safe and sound for many years.
