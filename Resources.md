@@ -36,7 +36,7 @@ Adds a strength bonus of 50% per exploitation.
 
 At nighttime, adds a vision bonus per exploitation, removes harvest effect, and protects from heathens.
 
-**Note: sunstone does not appear on the board if climatic effects are disabled.**
+**Please note: sunstone does not appear on the board if climatic effects are disabled.**
 
 ## Aquamarine
 
